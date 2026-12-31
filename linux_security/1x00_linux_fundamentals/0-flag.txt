@@ -1,1 +1,1 @@
-FLAG: c2fa8a64654a5caef3ccebd0140be7df
+c2fa8a64654a5caef3ccebd0140be7df
